@@ -1,0 +1,3 @@
+# /r/ must stay open: X and WhatsApp read it to build link previews
+User-agent: *
+Disallow: /api/

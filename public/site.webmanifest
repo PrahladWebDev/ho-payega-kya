@@ -1,0 +1,2 @@
+{ "name": "Ho Payega Kya?", "short_name": "Ho Payega Kya?", "start_url": "/", "display": "standalone", "background_color": "#bfe3c6", "theme_color": "#17594a",
+  "icons": [{ "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png" }] }

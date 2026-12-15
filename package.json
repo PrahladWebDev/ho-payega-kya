@@ -1,0 +1,21 @@
+{
+  "name": "ho-payega-kya",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ho Payega Kya? Five tiny desi games where a simple job refuses to get done.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^8.3.1"
+  }
+}
